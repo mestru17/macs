@@ -227,7 +227,7 @@ determine the exact padding."
    (font-lock-comment-face              :foreground macs-yellow-text
                                         :background macs-yellow-blend)
    (font-lock-constant-face             :foreground macs-purple-text
-                                        :background macs-purple-blend)
+                                        :background bg)
    (font-lock-delimiter-face            :foreground macs-grey-text
                                         :background bg)
    (font-lock-doc-face                  :foreground macs-yellow-text
