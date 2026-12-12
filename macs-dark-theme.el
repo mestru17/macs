@@ -76,20 +76,24 @@
    (modeline-bg-inactive-l (doom-darken grey 0.1)))
 
   ;;;; Base theme face overrides
-  ((region                       :background yellow
-                                 :foreground bg)
-   (hl-line                      :background black)
-   (font-lock-preprocessor-face  :weight 'normal)
-   (font-lock-function-call-face :slant 'normal
-                                 :foreground blue)
-   (eglot-semantic-declaration   :inherit nil
-                                 :foreground 'unspecified)
-   (eglot-semantic-enumMember    :inherit nil
-                                 :foreground 'unspecified)
-   (eglot-semantic-operator      :inherit nil
-                                 :foreground 'unspecified)
-   (markdown-markup-face         :background black)
-   (markdown-code-face           :background black))
+  ((region                        :background yellow
+                                  :foreground bg)
+   (hl-line                       :background black)
+   (font-lock-preprocessor-face   :weight 'normal)
+   (font-lock-function-call-face  :slant 'normal
+                                  :foreground blue)
+   (eglot-semantic-declaration    :inherit nil
+                                  :foreground 'unspecified)
+   (eglot-semantic-enumMember     :inherit nil
+                                  :foreground 'unspecified)
+   (eglot-semantic-operator       :inherit nil
+                                  :foreground 'unspecified)
+   (eglot-semantic-defaultLibrary :inherit nil
+                                  :foreground 'unspecified)
+   (eglot-semantic-static         :inherit nil
+                                  :foreground 'unspecified)
+   (markdown-markup-face          :background black)
+   (markdown-code-face            :background black))
 
   ;;;;;; Base theme variable overrides-
   ()
