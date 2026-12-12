@@ -49,14 +49,14 @@
    (highlight              yellow)
    (vertical-bar           (doom-darken blue 0.1))
    (selection              grey)
-   (builtin                violet)
+   (builtin                blue)
    (comments               yellow)
    (doc-comments           (doom-darken comments 0.15))
    (constants              violet)
    (functions              blue)
    (keywords               fg)
    (methods                blue)
-   (operators              grey)
+   (operators              fg)
    (type                   fg)
    (strings                green)
    (variables              fg)
@@ -76,9 +76,18 @@
    (modeline-bg-inactive-l (doom-darken grey 0.1)))
 
   ;;;; Base theme face overrides
-  ((region  :background yellow
-            :foreground bg)
-   (hl-line :background black))
+  ((region                       :background yellow
+                                 :foreground bg)
+   (hl-line                      :background black)
+   (font-lock-preprocessor-face  :weight 'normal)
+   (font-lock-function-call-face :slant 'normal
+                                 :foreground blue)
+   (eglot-semantic-declaration   :inherit nil
+                                 :foreground 'unspecified)
+   (eglot-semantic-enumMember    :inherit nil
+                                 :foreground 'unspecified)
+   (eglot-semantic-operator      :inherit nil
+                                 :foreground 'unspecified))
 
   ;;;;;; Base theme variable overrides-
   ()
