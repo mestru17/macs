@@ -87,7 +87,9 @@
    (eglot-semantic-enumMember    :inherit nil
                                  :foreground 'unspecified)
    (eglot-semantic-operator      :inherit nil
-                                 :foreground 'unspecified))
+                                 :foreground 'unspecified)
+   (markdown-markup-face         :background black)
+   (markdown-code-face           :background black))
 
   ;;;;;; Base theme variable overrides-
   ()
