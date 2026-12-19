@@ -43,7 +43,7 @@
    (dark-cyan   blue)
 
    ;; optional extra colors
-   (black '("#000000", "#000000", "black"))
+   (black '("#000000" "#000000" "black"))
 
    ;; face categories -- required for all themes
    (highlight              yellow)
