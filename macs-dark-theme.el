@@ -92,8 +92,12 @@
                                   :foreground 'unspecified)
    (eglot-semantic-static         :inherit nil
                                   :foreground 'unspecified)
+   (eglot-semantic-comment        :inherit nil
+                                  :foreground 'unspecified)
    (markdown-markup-face          :background black)
-   (markdown-code-face            :background black))
+   (markdown-code-face            :background black)
+   (whitespace-tab                :background 'unspecified :foreground grey)
+   (whitespace-indentation        :background 'unspecified))
 
   ;;;;;; Base theme variable overrides-
   ()
